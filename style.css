@@ -360,7 +360,7 @@ button {
   padding: 0.7rem;
   background-color: var(--surface);
   border: 1px solid var(--ink);
-  box-shadow: 12px 12px 0 var(--accent);
+  box-shadow: none;
 }
 
 .portrait-fallback {
@@ -883,27 +883,6 @@ textarea.form-control {
   margin: 0;
   font-size: 0.82rem;
   color: #94a3b8;
-}
-
-.back-top {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.6rem 0.95rem;
-  border: 1px solid #334155;
-  border-radius: 2px;
-  background: none;
-  color: #f8fafc;
-  font-size: 0.78rem;
-  font-weight: 600;
-  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
-}
-
-.back-top:hover,
-.back-top:focus-visible {
-  background-color: #f8fafc;
-  border-color: #f8fafc;
-  color: var(--ink);
 }
 
 /* ---------- Reveal ---------- */

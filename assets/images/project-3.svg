@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Sampul proyek Website Arena Futsal dan Mini Soccer">
+  <rect width="800" height="500" fill="#0f172a"/>
+  <g fill="none" stroke="#334155" stroke-width="2">
+    <rect x="96" y="130" width="608" height="242"/>
+    <line x1="400" y1="130" x2="400" y2="372"/>
+    <circle cx="400" cy="251" r="46"/>
+    <rect x="96" y="190" width="82" height="122"/>
+    <rect x="622" y="190" width="82" height="122"/>
+    <rect x="96" y="216" width="34" height="70"/>
+    <rect x="670" y="216" width="34" height="70"/>
+  </g>
+  <line x1="400" y1="130" x2="400" y2="372" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="400" cy="251" r="4" fill="#2563eb"/>
+  <circle cx="470" cy="300" r="24" fill="#2563eb"/>
+  <path d="M470 284 L484 295 L479 312 L461 312 L456 295 Z" fill="#0f172a"/>
+  <text x="96" y="72" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14" letter-spacing="3">PROYEK 03 — 2024</text>
+  <text x="704" y="152" fill="#2563eb" font-family="Space Grotesk, sans-serif" font-size="128" font-weight="700" text-anchor="end" letter-spacing="-6">03</text>
+  <text x="96" y="446" fill="#f8fafc" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="600" letter-spacing="-1.5">FUTSAL ARENA</text>
+  <text x="96" y="474" fill="#64748b" font-family="Inter, sans-serif" font-size="14" letter-spacing="2.5">MINI SOCCER · SISTEM BOOKING LAPANGAN</text>
+</svg>

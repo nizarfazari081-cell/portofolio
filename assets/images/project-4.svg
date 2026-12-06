@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Sampul proyek Evaluasi UI UX Aplikasi Akademik Mentari Unpam">
+  <rect width="800" height="500" fill="#eff4ff"/>
+  <g fill="none" stroke="#0f172a" stroke-width="2">
+    <rect x="544" y="96" width="168" height="308"/>
+    <line x1="544" y1="142" x2="712" y2="142"/>
+    <circle cx="582" cy="188" r="24"/>
+    <rect x="620" y="174" width="64" height="8"/>
+    <rect x="620" y="190" width="44" height="6"/>
+    <rect x="568" y="230" width="120" height="1"/>
+    <rect x="568" y="252" width="120" height="34"/>
+    <rect x="568" y="298" width="120" height="34"/>
+    <rect x="568" y="344" width="120" height="34"/>
+  </g>
+  <circle cx="582" cy="188" r="24" fill="#2563eb" stroke="none"/>
+  <rect x="568" y="252" width="4" height="34" fill="#2563eb" stroke="none"/>
+  <rect x="96" y="96" width="360" height="120" fill="none" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="96" y1="156" x2="456" y2="156" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="276" y1="96" x2="276" y2="216" stroke="#94a3b8" stroke-width="1"/>
+  <text x="96" y="72" fill="#64748b" font-family="Inter, sans-serif" font-size="14" letter-spacing="3">PROYEK 04 — 2024</text>
+  <text x="456" y="316" fill="#0f172a" font-family="Space Grotesk, sans-serif" font-size="128" font-weight="700" text-anchor="end" letter-spacing="-6">04</text>
+  <text x="96" y="446" fill="#0f172a" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="600" letter-spacing="-1.5">EVALUASI UI/UX</text>
+  <text x="96" y="474" fill="#64748b" font-family="Inter, sans-serif" font-size="14" letter-spacing="2.5">MENTARI UNPAM · USER FLOW &amp; WIREFRAME</text>
+</svg>

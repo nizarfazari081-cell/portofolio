@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Sampul proyek Website Badminton Sport Center">
+  <rect width="800" height="500" fill="#0f172a"/>
+  <g fill="none" stroke="#334155" stroke-width="2">
+    <rect x="96" y="112" width="608" height="278"/>
+    <line x1="96" y1="251" x2="704" y2="251"/>
+    <line x1="96" y1="152" x2="704" y2="152"/>
+    <line x1="96" y1="350" x2="704" y2="350"/>
+    <line x1="96" y1="185" x2="704" y2="185"/>
+    <line x1="96" y1="317" x2="704" y2="317"/>
+    <line x1="160" y1="112" x2="160" y2="390"/>
+    <line x1="640" y1="112" x2="640" y2="390"/>
+    <line x1="160" y1="251" x2="160" y2="390"/>
+    <line x1="640" y1="251" x2="640" y2="390"/>
+  </g>
+  <line x1="96" y1="251" x2="704" y2="251" stroke="#2563eb" stroke-width="3"/>
+  <text x="96" y="72" fill="#94a3b8" font-family="Inter, sans-serif" font-size="14" letter-spacing="3">PROYEK 01 — 2025</text>
+  <text x="704" y="198" fill="#2563eb" font-family="Space Grotesk, sans-serif" font-size="128" font-weight="700" text-anchor="end" letter-spacing="-6">01</text>
+  <text x="96" y="446" fill="#f8fafc" font-family="Space Grotesk, sans-serif" font-size="38" font-weight="600" letter-spacing="-1.5">BADMINTON</text>
+  <text x="96" y="474" fill="#64748b" font-family="Inter, sans-serif" font-size="14" letter-spacing="2.5">SPORT CENTER · SISTEM PEMESANAN LAPANGAN</text>
+</svg>

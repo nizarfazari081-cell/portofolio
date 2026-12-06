@@ -153,13 +153,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  /* ---------- Kembali ke atas ---------- */
-  const backTop = document.getElementById('backTop');
-  if (backTop) {
-    backTop.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: prefersReducedMotion ? 'auto' : 'smooth' });
-    });
-  }
 
   /* ---------- Validasi form kontak ---------- */
   const form = document.getElementById('contactForm');
